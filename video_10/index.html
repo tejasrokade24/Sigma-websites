@@ -1,11 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Video and Photos</title>
 </head>
+
 <body>
     hello!!!
+    <div>
+        <video src="video_4.mp4" width="555" height="255" controls poster="train.jpg"></video>
+        <!--can add autoplay,loop,muted,poster(used to give thumbnail) after controls all are attributes-->
+    </div>
+    <audio src="trakella.mp3" controls>Phonk</audio>
+    <!--if cant mention controls then audio cant be able to show attributes are smae as video and additional preload attributes(none, metadata, auto)-->
+
+    <svg width="400" height="110">
+        <rect width="400" height="110" style="fill:rgb(0,0,255);" />
+    </svg>
+    <div>
+        <iframe src="https://www.codewithharry.com/notes" frameborder="3" width="322" height="400"></iframe>
+    </div>
+
+    <div>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/9pcmvVJmm6w?si=bZiN_qMVwVsREK3m&amp;start=1"
+            title="YouTube video player" frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen ></iframe>"  <!--it have one attribute allowfullscreen-->
+    </div>
 </body>
+<!-- <svg="https://www.svgrepo.com/svg/547801/kiwi" height="200" width="200"></svg>
+
+        <img src="img.svg" alt="KIWI"> -->
+</body>
+
 </html>
